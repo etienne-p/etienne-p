@@ -2,7 +2,7 @@
 
 Self taught, curious, always eager to learn. My current focus is on low level GPGPU systems, and the intersection of Computer Graphics and Artificial Intelligence / Machine Learning.
 
-Currently building Digital Twins tools at Prevu3D. Previously building [Virtual Production](https://www.youtube.com/watch?v=Bn-QU4iGbw0) tools at Unity, at the crossroads of gaming and film. Before that, Lead Unity and R&D Developer at [Dpt](https://dpt.co/en/). My interests are in GPU Programming, Computer Graphics, Generative and Procedural Systems, Artificial Intelligence, Audio Programming...
+Currently building Digital Twins tools at Prevu3D. Previously building [Virtual Production](https://www.youtube.com/watch?v=Bn-QU4iGbw0) tools at Unity, at the crossroads of gaming and film. Before that, Unity Lead and R&D Developer at [Dpt](https://dpt.co/en/). My interests are at the intersection of Computer Graphics and Machine Learning, GPU Programming, Generative and Procedural Systems, Audio Programming...
 
 _You can also check my [vimeo](https://vimeo.com/user29307828) and [youtube](https://www.youtube.com/channel/UCiuT9t87PFXYyD41Tkn0q6w) for some **old** experiments._
 
@@ -14,16 +14,16 @@ _I also distinguish between recent projects and those preceding my time at Unity
 
 ## Recent (Post LLM)
 
-* [GaussianSplatsGradientFlow](https://github.com/etienne-p/GaussianSplatsGradientFlow) | A python implementation of the Gaussian Splats Optimization process.
+* [GaussianSplatsGradientFlow](https://github.com/etienne-p/GaussianSplatsGradientFlow) | A python implementation of the Gaussian Splats Optimization process (differentiable rendering).
 
 ## Recent (Pre LLM)
 
 * [OptixGaussianRenderer](https://github.com/etienne-p/OptixGaussianRenderer) | A Gaussian Splats Ray Tracer built from scratch with Optix & CUDA.
-* [CUDAGaussianRenderer](https://github.com/etienne-p/CUDAGaussianRenderer) | A Gaussian Splats Renderer built from scratch with CUDA.
+* [CUDAGaussianRenderer](https://github.com/etienne-p/CUDAGaussianRenderer) | A Gaussian Splats Rasterizer built from scratch with CUDA.
 * [CUDA-Photogrammetry-Rotation-Estimation](https://github.com/etienne-p/CUDA-Photogrammetry-Rotation-Estimation) | Estimation of the rotation of a geometric dataset based on its normals. Implemented using CUDA.
 * [ofxPolygonTriangulation](https://github.com/etienne-p/ofxPolygonTriangulation) | an OpenFrameworks addon for Computational Geometry in C++.
-* [UnityGaussianMixtureModel](https://github.com/etienne-p/UnityGaussianMixtureModel) | An implementation of a Gaussian Mixture Model (Machine Learning Clustering technique) in Unity using Compute Shaders.
-* [UnityMorphologicalAntialiasing](https://github.com/etienne-p/UnityMorphologicalAntialiasing) | An implementation of Morphological Antialiasing for Unity's Universal Render Pipeline.
+* [UnityGaussianMixtureModel](https://github.com/etienne-p/UnityGaussianMixtureModel) | An implementation of a Gaussian Mixture Model (Machine Learning Clustering technique) using Compute Shaders.
+* [UnityMorphologicalAntialiasing](https://github.com/etienne-p/UnityMorphologicalAntialiasing) | An implementation of Morphological Antialiasing as a post process.
 * [Line-Disc-Distance](https://github.com/etienne-p/Line-Disc-Distance) | Distance between a line and a disc.
 
 ## Visual (2017 and earlier)
